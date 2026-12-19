@@ -1,0 +1,773 @@
+{
+ "id": "f5fbf922db7bedeeb24d91b356679447",
+ "source": "Swiss Dwellings v3.0.0 (CC BY 4.0)",
+ "units": "m",
+ "rooms": [
+  {
+   "id": "R1",
+   "name": "Corridor",
+   "type": "hall",
+   "source_type": "CORRIDOR",
+   "area_m2": 6.96,
+   "dims_m": null,
+   "doors_to": [
+    "Bathroom",
+    "Living / Dining",
+    "OUTSIDE",
+    "Room 1",
+    "Room 2"
+   ],
+   "suspicious_open": [],
+   "open_to": [],
+   "windows": 0,
+   "polygon": [
+    [
+     6.13,
+     3.879
+    ],
+    [
+     6.117,
+     6.749
+    ],
+    [
+     7.487,
+     6.749
+    ],
+    [
+     7.487,
+     5.879
+    ],
+    [
+     7.49,
+     5.879
+    ],
+    [
+     7.49,
+     5.838
+    ],
+    [
+     8.622,
+     5.838
+    ],
+    [
+     8.623,
+     3.023
+    ],
+    [
+     7.663,
+     3.027
+    ],
+    [
+     7.662,
+     3.849
+    ],
+    [
+     7.65,
+     3.849
+    ],
+    [
+     7.65,
+     3.88
+    ]
+   ]
+  },
+  {
+   "id": "R2",
+   "name": "Kitchen",
+   "type": "kitchen",
+   "source_type": "KITCHEN",
+   "area_m2": 6.28,
+   "dims_m": [
+    2.18,
+    2.89
+   ],
+   "doors_to": [
+    "Living / Dining"
+   ],
+   "suspicious_open": [],
+   "open_to": [],
+   "windows": 0,
+   "polygon": [
+    [
+     10.47,
+     5.999
+    ],
+    [
+     7.585,
+     5.998
+    ],
+    [
+     7.584,
+     8.175
+    ],
+    [
+     10.469,
+     8.176
+    ]
+   ]
+  },
+  {
+   "id": "R3",
+   "name": "Room 1",
+   "type": "room",
+   "source_type": "ROOM",
+   "area_m2": 16.77,
+   "dims_m": [
+    2.88,
+    5.82
+   ],
+   "doors_to": [
+    "Balcony 2",
+    "Corridor"
+   ],
+   "suspicious_open": [],
+   "open_to": [],
+   "windows": 1,
+   "polygon": [
+    [
+     1.67,
+     0.9
+    ],
+    [
+     1.674,
+     3.782
+    ],
+    [
+     7.492,
+     3.784
+    ],
+    [
+     7.493,
+     0.902
+    ]
+   ]
+  },
+  {
+   "id": "R4",
+   "name": "Balcony 1",
+   "type": "outdoor",
+   "source_type": "BALCONY",
+   "area_m2": 5.52,
+   "dims_m": [
+    1.36,
+    4.06
+   ],
+   "doors_to": [
+    "Living / Dining"
+   ],
+   "suspicious_open": [],
+   "open_to": [],
+   "windows": 0,
+   "polygon": [
+    [
+     0.924,
+     6.889
+    ],
+    [
+     0.161,
+     6.889
+    ],
+    [
+     0.161,
+     6.897
+    ],
+    [
+     0.102,
+     6.897
+    ],
+    [
+     0.101,
+     10.948
+    ],
+    [
+     1.437,
+     10.949
+    ],
+    [
+     1.437,
+     10.933
+    ],
+    [
+     1.464,
+     10.933
+    ],
+    [
+     1.457,
+     6.907
+    ],
+    [
+     1.441,
+     6.907
+    ],
+    [
+     1.441,
+     6.891
+    ],
+    [
+     0.924,
+     6.891
+    ]
+   ]
+  },
+  {
+   "id": "R5",
+   "name": "Room 2",
+   "type": "room",
+   "source_type": "ROOM",
+   "area_m2": 12.53,
+   "dims_m": [
+    2.87,
+    4.38
+   ],
+   "doors_to": [
+    "Balcony 2",
+    "Corridor"
+   ],
+   "suspicious_open": [],
+   "open_to": [],
+   "windows": 1,
+   "polygon": [
+    [
+     1.674,
+     3.877
+    ],
+    [
+     1.679,
+     6.747
+    ],
+    [
+     6.038,
+     6.749
+    ],
+    [
+     6.05,
+     3.879
+    ]
+   ]
+  },
+  {
+   "id": "R6",
+   "name": "Balcony 2",
+   "type": "outdoor",
+   "source_type": "BALCONY",
+   "area_m2": 7.87,
+   "dims_m": [
+    1.35,
+    5.84
+   ],
+   "doors_to": [
+    "Room 1",
+    "Room 2"
+   ],
+   "suspicious_open": [],
+   "open_to": [],
+   "windows": 0,
+   "polygon": [
+    [
+     0.105,
+     0.899
+    ],
+    [
+     0.102,
+     6.731
+    ],
+    [
+     0.161,
+     6.731
+    ],
+    [
+     0.161,
+     6.738
+    ],
+    [
+     0.924,
+     6.739
+    ],
+    [
+     0.924,
+     6.733
+    ],
+    [
+     1.457,
+     6.733
+    ],
+    [
+     1.447,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "R7",
+   "name": "Bathroom",
+   "type": "bathroom",
+   "source_type": "BATHROOM",
+   "area_m2": 3.49,
+   "dims_m": [
+    1.62,
+    2.16
+   ],
+   "doors_to": [
+    "Corridor"
+   ],
+   "suspicious_open": [],
+   "open_to": [],
+   "windows": 0,
+   "polygon": [
+    [
+     8.713,
+     3.683
+    ],
+    [
+     8.712,
+     5.838
+    ],
+    [
+     10.332,
+     5.839
+    ],
+    [
+     10.333,
+     3.683
+    ]
+   ]
+  },
+  {
+   "id": "R8",
+   "name": "Living / Dining",
+   "type": "living",
+   "source_type": "LIVING_DINING",
+   "area_m2": 31.02,
+   "dims_m": null,
+   "doors_to": [
+    "Balcony 1",
+    "Corridor",
+    "Kitchen"
+   ],
+   "suspicious_open": [],
+   "open_to": [],
+   "windows": 2,
+   "polygon": [
+    [
+     10.469,
+     8.354
+    ],
+    [
+     7.584,
+     8.353
+    ],
+    [
+     7.584,
+     8.36
+    ],
+    [
+     7.486,
+     8.36
+    ],
+    [
+     7.487,
+     6.909
+    ],
+    [
+     1.679,
+     6.907
+    ],
+    [
+     1.686,
+     10.933
+    ],
+    [
+     10.468,
+     10.925
+    ]
+   ]
+  }
+ ],
+ "doors": [
+  {
+   "id": "D1",
+   "kind": "DOOR",
+   "joins": [
+    "Living / Dining",
+    "Balcony 1"
+   ],
+   "dangling": false,
+   "width_m": 0.64,
+   "polygon": [
+    [
+     1.684,
+     7.083
+    ],
+    [
+     1.453,
+     7.083
+    ],
+    [
+     1.454,
+     7.726
+    ],
+    [
+     1.685,
+     7.725
+    ]
+   ]
+  },
+  {
+   "id": "D2",
+   "kind": "DOOR",
+   "joins": [
+    "Living / Dining",
+    "Corridor"
+   ],
+   "dangling": false,
+   "width_m": 0.86,
+   "polygon": [
+    [
+     6.157,
+     6.746
+    ],
+    [
+     6.157,
+     6.912
+    ],
+    [
+     7.016,
+     6.912
+    ],
+    [
+     7.016,
+     6.746
+    ]
+   ]
+  },
+  {
+   "id": "D3",
+   "kind": "DOOR",
+   "joins": [
+    "Balcony 2",
+    "Room 2"
+   ],
+   "dangling": false,
+   "width_m": 0.66,
+   "polygon": [
+    [
+     1.682,
+     5.481
+    ],
+    [
+     1.45,
+     5.482
+    ],
+    [
+     1.452,
+     6.141
+    ],
+    [
+     1.683,
+     6.141
+    ]
+   ]
+  },
+  {
+   "id": "D4",
+   "kind": "ENTRANCE_DOOR",
+   "joins": [
+    "OUTSIDE",
+    "Corridor"
+   ],
+   "dangling": false,
+   "width_m": 0.88,
+   "polygon": [
+    [
+     7.677,
+     2.857
+    ],
+    [
+     7.677,
+     3.03
+    ],
+    [
+     8.561,
+     3.027
+    ],
+    [
+     8.561,
+     2.854
+    ]
+   ]
+  },
+  {
+   "id": "D5",
+   "kind": "DOOR",
+   "joins": [
+    "Living / Dining",
+    "Kitchen"
+   ],
+   "dangling": false,
+   "width_m": 0.72,
+   "polygon": [
+    [
+     7.586,
+     6.951
+    ],
+    [
+     7.485,
+     6.951
+    ],
+    [
+     7.485,
+     7.667
+    ],
+    [
+     7.585,
+     7.667
+    ]
+   ]
+  },
+  {
+   "id": "D6",
+   "kind": "DOOR",
+   "joins": [
+    "Corridor",
+    "Room 1"
+   ],
+   "dangling": false,
+   "width_m": 0.83,
+   "polygon": [
+    [
+     6.176,
+     3.782
+    ],
+    [
+     6.176,
+     3.881
+    ],
+    [
+     7.005,
+     3.881
+    ],
+    [
+     7.005,
+     3.783
+    ]
+   ]
+  },
+  {
+   "id": "D7",
+   "kind": "DOOR",
+   "joins": [
+    "Corridor",
+    "Bathroom"
+   ],
+   "dangling": false,
+   "width_m": 0.66,
+   "polygon": [
+    [
+     8.714,
+     4.424
+    ],
+    [
+     8.621,
+     4.424
+    ],
+    [
+     8.621,
+     5.086
+    ],
+    [
+     8.714,
+     5.086
+    ]
+   ]
+  },
+  {
+   "id": "D8",
+   "kind": "DOOR",
+   "joins": [
+    "Room 1",
+    "Balcony 2"
+   ],
+   "dangling": false,
+   "width_m": 0.64,
+   "polygon": [
+    [
+     1.675,
+     1.373
+    ],
+    [
+     1.444,
+     1.373
+    ],
+    [
+     1.445,
+     2.015
+    ],
+    [
+     1.676,
+     2.015
+    ]
+   ]
+  },
+  {
+   "id": "D9",
+   "kind": "DOOR",
+   "joins": [
+    "Room 2",
+    "Corridor"
+   ],
+   "dangling": false,
+   "width_m": 0.86,
+   "polygon": [
+    [
+     6.04,
+     6.021
+    ],
+    [
+     6.121,
+     6.021
+    ],
+    [
+     6.125,
+     5.164
+    ],
+    [
+     6.044,
+     5.164
+    ]
+   ]
+  },
+  {
+   "id": "D10",
+   "kind": "DOOR",
+   "joins": [
+    "Balcony 1",
+    "Living / Dining"
+   ],
+   "dangling": false,
+   "width_m": 1.2,
+   "polygon": [
+    [
+     1.688,
+     9.561
+    ],
+    [
+     1.457,
+     9.561
+    ],
+    [
+     1.459,
+     10.756
+    ],
+    [
+     1.69,
+     10.756
+    ]
+   ]
+  }
+ ],
+ "windows": [
+  {
+   "id": "W1",
+   "room": "Living / Dining",
+   "polygon": [
+    [
+     1.685,
+     7.709
+    ],
+    [
+     1.454,
+     7.709
+    ],
+    [
+     1.457,
+     9.573
+    ],
+    [
+     1.688,
+     9.573
+    ]
+   ]
+  },
+  {
+   "id": "W2",
+   "room": "Living / Dining",
+   "polygon": [
+    [
+     9.957,
+     10.926
+    ],
+    [
+     8.157,
+     10.927
+    ],
+    [
+     8.158,
+     11.197
+    ],
+    [
+     9.958,
+     11.196
+    ]
+   ]
+  },
+  {
+   "id": "W3",
+   "room": "Room 2",
+   "polygon": [
+    [
+     1.68,
+     4.332
+    ],
+    [
+     1.449,
+     4.332
+    ],
+    [
+     1.45,
+     5.476
+    ],
+    [
+     1.682,
+     5.476
+    ]
+   ]
+  },
+  {
+   "id": "W4",
+   "room": "Room 1",
+   "polygon": [
+    [
+     1.447,
+     3.307
+    ],
+    [
+     1.678,
+     3.306
+    ],
+    [
+     1.676,
+     2.005
+    ],
+    [
+     1.445,
+     2.006
+    ]
+   ]
+  }
+ ],
+ "unreachable": [],
+ "bad_doors": [],
+ "plan_id": "f5fbf922",
+ "image": "images/f5fbf922.png",
+ "image_px": [
+  1377,
+  1360
+ ],
+ "frame_cm": [
+  -119.60081881814027,
+  1257.0395390785332,
+  -120.0,
+  1240.2041568773986
+ ],
+ "px_per_m": 100
+}

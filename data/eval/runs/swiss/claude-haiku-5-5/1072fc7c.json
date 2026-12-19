@@ -1,0 +1,244 @@
+{
+ "id": "1072fc7c",
+ "model": "claude-haiku-5-5",
+ "effort": "medium",
+ "status": "verified",
+ "attempts": [
+  {
+   "extraction": {
+    "rooms": [
+     {
+      "name": "Room",
+      "type": "living",
+      "polygon": [
+       [
+        140.0,
+        152.0
+       ],
+       [
+        628.0,
+        152.0
+       ],
+       [
+        628.0,
+        618.0
+       ],
+       [
+        535.0,
+        618.0
+       ],
+       [
+        535.0,
+        598.0
+       ],
+       [
+        283.0,
+        598.0
+       ],
+       [
+        283.0,
+        604.0
+       ],
+       [
+        140.0,
+        604.0
+       ]
+      ],
+      "printed_area_m2": 21.5
+     },
+     {
+      "name": "Kitchen",
+      "type": "kitchen",
+      "polygon": [
+       [
+        283.0,
+        598.0
+       ],
+       [
+        535.0,
+        598.0
+       ],
+       [
+        535.0,
+        835.0
+       ],
+       [
+        283.0,
+        835.0
+       ]
+      ],
+      "printed_area_m2": 5.8
+     },
+     {
+      "name": "Corridor",
+      "type": "hall",
+      "polygon": [
+       [
+        535.0,
+        630.0
+       ],
+       [
+        813.0,
+        630.0
+       ],
+       [
+        813.0,
+        835.0
+       ],
+       [
+        535.0,
+        835.0
+       ]
+      ],
+      "printed_area_m2": 5.7
+     },
+     {
+      "name": "Bathroom",
+      "type": "bathroom",
+      "polygon": [
+       [
+        648.0,
+        405.0
+       ],
+       [
+        815.0,
+        405.0
+       ],
+       [
+        815.0,
+        618.0
+       ],
+       [
+        648.0,
+        618.0
+       ]
+      ],
+      "printed_area_m2": 3.5
+     },
+     {
+      "name": "Balcony",
+      "type": "outdoor",
+      "polygon": [
+       [
+        133.0,
+        622.0
+       ],
+       [
+        267.0,
+        622.0
+       ],
+       [
+        267.0,
+        880.0
+       ],
+       [
+        133.0,
+        880.0
+       ]
+      ],
+      "printed_area_m2": 3.4
+     }
+    ],
+    "doors": [
+     {
+      "between": [
+       "Room",
+       "Balcony"
+      ],
+      "at": [
+       183.0,
+       612.0
+      ]
+     },
+     {
+      "between": [
+       "Room",
+       "Corridor"
+      ],
+      "at": [
+       584.0,
+       620.0
+      ]
+     },
+     {
+      "between": [
+       "Kitchen",
+       "Corridor"
+      ],
+      "at": [
+       530.0,
+       715.0
+      ]
+     },
+     {
+      "between": [
+       "Corridor",
+       "Bathroom"
+      ],
+      "at": [
+       690.0,
+       625.0
+      ]
+     },
+     {
+      "between": [
+       "Corridor",
+       "OUTSIDE"
+      ],
+      "at": [
+       760.0,
+       850.0
+      ]
+     }
+    ],
+    "windows": [
+     {
+      "room": "Room",
+      "at": [
+       132.0,
+       380.0
+      ]
+     },
+     {
+      "room": "Kitchen",
+      "at": [
+       274.0,
+       740.0
+      ]
+     }
+    ],
+    "notes": "Coordinates are estimated from the drawing. Room-to-balcony and kitchen-to-balcony openings are read as a door and a window respectively. The left-wall window in Room is a single approximate centre for a double window."
+   },
+   "usage": {
+    "input": 2963,
+    "output": 2413,
+    "cost_usd": 0.0015028,
+    "seconds": 11.9
+   },
+   "error": null,
+   "issues": []
+  }
+ ],
+ "rules": {
+  "R1": {
+   "pass": true,
+   "details": []
+  },
+  "R2": {
+   "pass": true,
+   "details": []
+  },
+  "R3": {
+   "pass": true,
+   "details": []
+  },
+  "R4": {
+   "pass": true,
+   "details": []
+  },
+  "R5": {
+   "pass": true,
+   "details": []
+  }
+ }
+}

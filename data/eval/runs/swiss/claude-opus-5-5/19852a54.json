@@ -1,0 +1,325 @@
+{
+ "id": "19852a54",
+ "model": "claude-opus-5-5",
+ "effort": "medium",
+ "status": "verified",
+ "attempts": [
+  {
+   "extraction": {
+    "rooms": [
+     {
+      "name": "Balcony",
+      "type": "outdoor",
+      "polygon": [
+       [
+        209.0,
+        134.0
+       ],
+       [
+        468.0,
+        134.0
+       ],
+       [
+        474.0,
+        242.0
+       ],
+       [
+        209.0,
+        242.0
+       ]
+      ],
+      "printed_area_m2": 2.8
+     },
+     {
+      "name": "Kitchen",
+      "type": "kitchen",
+      "polygon": [
+       [
+        211.0,
+        256.0
+       ],
+       [
+        476.0,
+        256.0
+       ],
+       [
+        476.0,
+        705.0
+       ],
+       [
+        211.0,
+        705.0
+       ]
+      ],
+      "printed_area_m2": 11.9
+     },
+     {
+      "name": "Bedroom 2",
+      "type": "bedroom",
+      "polygon": [
+       [
+        485.0,
+        256.0
+       ],
+       [
+        832.0,
+        256.0
+       ],
+       [
+        832.0,
+        648.0
+       ],
+       [
+        780.0,
+        648.0
+       ],
+       [
+        780.0,
+        705.0
+       ],
+       [
+        485.0,
+        705.0
+       ]
+      ],
+      "printed_area_m2": 15.3
+     },
+     {
+      "name": "Bathroom",
+      "type": "bathroom",
+      "polygon": [
+       [
+        211.0,
+        744.0
+       ],
+       [
+        361.0,
+        744.0
+       ],
+       [
+        361.0,
+        880.0
+       ],
+       [
+        323.0,
+        880.0
+       ],
+       [
+        323.0,
+        975.0
+       ],
+       [
+        211.0,
+        975.0
+       ]
+      ],
+      "printed_area_m2": 3.1
+     },
+     {
+      "name": "Corridor",
+      "type": "hall",
+      "polygon": [
+       [
+        375.0,
+        718.0
+       ],
+       [
+        630.0,
+        718.0
+       ],
+       [
+        630.0,
+        975.0
+       ],
+       [
+        329.0,
+        975.0
+       ],
+       [
+        329.0,
+        886.0
+       ],
+       [
+        375.0,
+        886.0
+       ]
+      ],
+      "printed_area_m2": 7.0
+     },
+     {
+      "name": "Bedroom 1",
+      "type": "bedroom",
+      "polygon": [
+       [
+        210.0,
+        988.0
+       ],
+       [
+        476.0,
+        988.0
+       ],
+       [
+        476.0,
+        1476.0
+       ],
+       [
+        210.0,
+        1476.0
+       ]
+      ],
+      "printed_area_m2": 13.1
+     },
+     {
+      "name": "Room",
+      "type": "room",
+      "polygon": [
+       [
+        485.0,
+        988.0
+       ],
+       [
+        837.0,
+        988.0
+       ],
+       [
+        837.0,
+        1476.0
+       ],
+       [
+        485.0,
+        1476.0
+       ]
+      ],
+      "printed_area_m2": 17.2
+     }
+    ],
+    "doors": [
+     {
+      "between": [
+       "Kitchen",
+       "Balcony"
+      ],
+      "at": [
+       357.0,
+       248.0
+      ]
+     },
+     {
+      "between": [
+       "Kitchen",
+       "Corridor"
+      ],
+      "at": [
+       424.0,
+       711.0
+      ]
+     },
+     {
+      "between": [
+       "Bedroom 2",
+       "Corridor"
+      ],
+      "at": [
+       563.0,
+       711.0
+      ]
+     },
+     {
+      "between": [
+       "Bathroom",
+       "Corridor"
+      ],
+      "at": [
+       368.0,
+       839.0
+      ]
+     },
+     {
+      "between": [
+       "Corridor",
+       "OUTSIDE"
+      ],
+      "at": [
+       637.0,
+       919.0
+      ]
+     },
+     {
+      "between": [
+       "Bedroom 1",
+       "Corridor"
+      ],
+      "at": [
+       427.0,
+       981.0
+      ]
+     },
+     {
+      "between": [
+       "Room",
+       "Corridor"
+      ],
+      "at": [
+       564.0,
+       981.0
+      ]
+     }
+    ],
+    "windows": [
+     {
+      "room": "Bedroom 2",
+      "at": [
+       694.0,
+       248.0
+      ]
+     },
+     {
+      "room": "Bedroom 1",
+      "at": [
+       390.0,
+       1486.0
+      ]
+     },
+     {
+      "room": "Room",
+      "at": [
+       660.0,
+       1486.0
+      ]
+     }
+    ],
+    "notes": "Small storage space above bathroom (211-361,718-740) not included; shaft in Bedroom 2 corner excluded."
+   },
+   "usage": {
+    "input": 3724,
+    "output": 747,
+    "cost_usd": 0.029836,
+    "seconds": 6.5
+   },
+   "error": null,
+   "issues": []
+  }
+ ],
+ "rules": {
+  "R1": {
+   "pass": true,
+   "details": []
+  },
+  "R2": {
+   "pass": true,
+   "details": []
+  },
+  "R3": {
+   "pass": true,
+   "details": []
+  },
+  "R4": {
+   "pass": true,
+   "details": []
+  },
+  "R5": {
+   "pass": true,
+   "details": []
+  }
+ }
+}

@@ -1,0 +1,823 @@
+{
+ "id": "59529ec0",
+ "model": "claude-haiku-5-5",
+ "effort": "medium",
+ "status": "flagged",
+ "attempts": [
+  {
+   "extraction": {
+    "rooms": [
+     {
+      "name": "Balcony",
+      "type": "outdoor",
+      "polygon": [
+       [
+        120.0,
+        207.0
+       ],
+       [
+        418.0,
+        207.0
+       ],
+       [
+        418.0,
+        688.0
+       ],
+       [
+        120.0,
+        688.0
+       ]
+      ],
+      "printed_area_m2": 14.2
+     },
+     {
+      "name": "Living / Dining",
+      "type": "living",
+      "polygon": [
+       [
+        448.0,
+        218.0
+       ],
+       [
+        1130.0,
+        218.0
+       ],
+       [
+        1130.0,
+        598.0
+       ],
+       [
+        1005.0,
+        598.0
+       ],
+       [
+        1005.0,
+        670.0
+       ],
+       [
+        885.0,
+        670.0
+       ],
+       [
+        448.0,
+        670.0
+       ]
+      ],
+      "printed_area_m2": 29.9
+     },
+     {
+      "name": "Kitchen",
+      "type": "kitchen",
+      "polygon": [
+       [
+        1130.0,
+        218.0
+       ],
+       [
+        1442.0,
+        218.0
+       ],
+       [
+        1442.0,
+        466.0
+       ],
+       [
+        1140.0,
+        466.0
+       ],
+       [
+        1140.0,
+        400.0
+       ],
+       [
+        1130.0,
+        400.0
+       ]
+      ],
+      "printed_area_m2": 7.1
+     },
+     {
+      "name": "Corridor 1",
+      "type": "hall",
+      "polygon": [
+       [
+        1145.0,
+        470.0
+       ],
+       [
+        1442.0,
+        470.0
+       ],
+       [
+        1442.0,
+        598.0
+       ],
+       [
+        1145.0,
+        598.0
+       ]
+      ],
+      "printed_area_m2": 4.2
+     },
+     {
+      "name": "Bathroom 1",
+      "type": "bathroom",
+      "polygon": [
+       [
+        1022.0,
+        615.0
+       ],
+       [
+        1258.0,
+        615.0
+       ],
+       [
+        1258.0,
+        893.0
+       ],
+       [
+        1022.0,
+        893.0
+       ]
+      ],
+      "printed_area_m2": 5.7
+     },
+     {
+      "name": "Bathroom 2",
+      "type": "bathroom",
+      "polygon": [
+       [
+        1285.0,
+        615.0
+       ],
+       [
+        1442.0,
+        615.0
+       ],
+       [
+        1442.0,
+        893.0
+       ],
+       [
+        1285.0,
+        893.0
+       ]
+      ],
+      "printed_area_m2": 3.4
+     },
+     {
+      "name": "Room 1",
+      "type": "bedroom",
+      "polygon": [
+       [
+        1022.0,
+        910.0
+       ],
+       [
+        1442.0,
+        910.0
+       ],
+       [
+        1442.0,
+        1266.0
+       ],
+       [
+        1022.0,
+        1266.0
+       ]
+      ],
+      "printed_area_m2": 14.9
+     },
+     {
+      "name": "Room 2",
+      "type": "bedroom",
+      "polygon": [
+       [
+        448.0,
+        688.0
+       ],
+       [
+        870.0,
+        688.0
+       ],
+       [
+        870.0,
+        970.0
+       ],
+       [
+        448.0,
+        970.0
+       ]
+      ],
+      "printed_area_m2": 11.9
+     },
+     {
+      "name": "Room 3",
+      "type": "bedroom",
+      "polygon": [
+       [
+        448.0,
+        986.0
+       ],
+       [
+        870.0,
+        986.0
+       ],
+       [
+        870.0,
+        1266.0
+       ],
+       [
+        448.0,
+        1266.0
+       ]
+      ],
+      "printed_area_m2": 11.8
+     },
+     {
+      "name": "Corridor 2",
+      "type": "hall",
+      "polygon": [
+       [
+        885.0,
+        688.0
+       ],
+       [
+        1005.0,
+        688.0
+       ],
+       [
+        1005.0,
+        1266.0
+       ],
+       [
+        885.0,
+        1266.0
+       ]
+      ],
+      "printed_area_m2": 6.9
+     }
+    ],
+    "doors": [
+     {
+      "between": [
+       "Living / Dining",
+       "Balcony"
+      ],
+      "at": [
+       430.0,
+       520.0
+      ]
+     },
+     {
+      "between": [
+       "Living / Dining",
+       "Corridor 1"
+      ],
+      "at": [
+       1135.0,
+       540.0
+      ]
+     },
+     {
+      "between": [
+       "Living / Dining",
+       "Corridor 2"
+      ],
+      "at": [
+       945.0,
+       670.0
+      ]
+     },
+     {
+      "between": [
+       "Corridor 1",
+       "OUTSIDE"
+      ],
+      "at": [
+       1392.0,
+       540.0
+      ]
+     },
+     {
+      "between": [
+       "Corridor 1",
+       "Bathroom 2"
+      ],
+      "at": [
+       1390.0,
+       605.0
+      ]
+     },
+     {
+      "between": [
+       "Corridor 2",
+       "Bathroom 1"
+      ],
+      "at": [
+       1015.0,
+       760.0
+      ]
+     },
+     {
+      "between": [
+       "Corridor 2",
+       "Room 1"
+      ],
+      "at": [
+       1015.0,
+       1040.0
+      ]
+     },
+     {
+      "between": [
+       "Corridor 2",
+       "Room 2"
+      ],
+      "at": [
+       870.0,
+       915.0
+      ]
+     },
+     {
+      "between": [
+       "Corridor 2",
+       "Room 3"
+      ],
+      "at": [
+       870.0,
+       1040.0
+      ]
+     }
+    ],
+    "windows": [
+     {
+      "room": "Kitchen",
+      "at": [
+       1455.0,
+       342.0
+      ]
+     },
+     {
+      "room": "Bathroom 2",
+      "at": [
+       1455.0,
+       850.0
+      ]
+     },
+     {
+      "room": "Room 1",
+      "at": [
+       1455.0,
+       1120.0
+      ]
+     },
+     {
+      "room": "Room 2",
+      "at": [
+       432.0,
+       835.0
+      ]
+     },
+     {
+      "room": "Room 3",
+      "at": [
+       432.0,
+       1120.0
+      ]
+     }
+    ],
+    "notes": "Entrance door to the flat is not clearly identifiable; door positions estimated from swing arcs. Bathroom 1 and Bathroom 2 share a partition with no door. Windows on the balcony side and kitchen/bathroom details are approximate."
+   },
+   "usage": {
+    "input": 4427,
+    "output": 3205,
+    "cost_usd": 0.0020452,
+    "seconds": 15.9
+   },
+   "error": null,
+   "issues": [
+    "Bathroom 1: traced outline is 6.6 m² but the drawing prints 5.7 m² (at 100 px per metre); retrace it along the inner wall faces",
+    "Bathroom 2: traced outline is 4.4 m² but the drawing prints 3.4 m² (at 100 px per metre); retrace it along the inner wall faces"
+   ]
+  },
+  {
+   "extraction": {
+    "rooms": [
+     {
+      "name": "Balcony",
+      "type": "outdoor",
+      "polygon": [
+       [
+        120.0,
+        207.0
+       ],
+       [
+        418.0,
+        207.0
+       ],
+       [
+        418.0,
+        688.0
+       ],
+       [
+        120.0,
+        688.0
+       ]
+      ],
+      "printed_area_m2": 14.2
+     },
+     {
+      "name": "Living / Dining",
+      "type": "living",
+      "polygon": [
+       [
+        448.0,
+        218.0
+       ],
+       [
+        1130.0,
+        218.0
+       ],
+       [
+        1130.0,
+        598.0
+       ],
+       [
+        1005.0,
+        598.0
+       ],
+       [
+        1005.0,
+        670.0
+       ],
+       [
+        885.0,
+        670.0
+       ],
+       [
+        448.0,
+        670.0
+       ]
+      ],
+      "printed_area_m2": 29.9
+     },
+     {
+      "name": "Kitchen",
+      "type": "kitchen",
+      "polygon": [
+       [
+        1130.0,
+        218.0
+       ],
+       [
+        1442.0,
+        218.0
+       ],
+       [
+        1442.0,
+        466.0
+       ],
+       [
+        1140.0,
+        466.0
+       ],
+       [
+        1140.0,
+        400.0
+       ],
+       [
+        1130.0,
+        400.0
+       ]
+      ],
+      "printed_area_m2": 7.1
+     },
+     {
+      "name": "Corridor 1",
+      "type": "hall",
+      "polygon": [
+       [
+        1145.0,
+        470.0
+       ],
+       [
+        1442.0,
+        470.0
+       ],
+       [
+        1442.0,
+        598.0
+       ],
+       [
+        1145.0,
+        598.0
+       ]
+      ],
+      "printed_area_m2": 4.2
+     },
+     {
+      "name": "Bathroom 1",
+      "type": "bathroom",
+      "polygon": [
+       [
+        1022.0,
+        650.0
+       ],
+       [
+        1258.0,
+        650.0
+       ],
+       [
+        1258.0,
+        893.0
+       ],
+       [
+        1022.0,
+        893.0
+       ]
+      ],
+      "printed_area_m2": 5.7
+     },
+     {
+      "name": "Bathroom 2",
+      "type": "bathroom",
+      "polygon": [
+       [
+        1285.0,
+        676.0
+       ],
+       [
+        1442.0,
+        676.0
+       ],
+       [
+        1442.0,
+        893.0
+       ],
+       [
+        1285.0,
+        893.0
+       ]
+      ],
+      "printed_area_m2": 3.4
+     },
+     {
+      "name": "Room 1",
+      "type": "bedroom",
+      "polygon": [
+       [
+        1022.0,
+        910.0
+       ],
+       [
+        1442.0,
+        910.0
+       ],
+       [
+        1442.0,
+        1266.0
+       ],
+       [
+        1022.0,
+        1266.0
+       ]
+      ],
+      "printed_area_m2": 14.9
+     },
+     {
+      "name": "Room 2",
+      "type": "bedroom",
+      "polygon": [
+       [
+        448.0,
+        688.0
+       ],
+       [
+        870.0,
+        688.0
+       ],
+       [
+        870.0,
+        970.0
+       ],
+       [
+        448.0,
+        970.0
+       ]
+      ],
+      "printed_area_m2": 11.9
+     },
+     {
+      "name": "Room 3",
+      "type": "bedroom",
+      "polygon": [
+       [
+        448.0,
+        986.0
+       ],
+       [
+        870.0,
+        986.0
+       ],
+       [
+        870.0,
+        1266.0
+       ],
+       [
+        448.0,
+        1266.0
+       ]
+      ],
+      "printed_area_m2": 11.8
+     },
+     {
+      "name": "Corridor 2",
+      "type": "hall",
+      "polygon": [
+       [
+        885.0,
+        688.0
+       ],
+       [
+        1005.0,
+        688.0
+       ],
+       [
+        1005.0,
+        1266.0
+       ],
+       [
+        885.0,
+        1266.0
+       ]
+      ],
+      "printed_area_m2": 6.9
+     }
+    ],
+    "doors": [
+     {
+      "between": [
+       "Living / Dining",
+       "Balcony"
+      ],
+      "at": [
+       430.0,
+       520.0
+      ]
+     },
+     {
+      "between": [
+       "Living / Dining",
+       "Corridor 1"
+      ],
+      "at": [
+       1135.0,
+       540.0
+      ]
+     },
+     {
+      "between": [
+       "Living / Dining",
+       "Corridor 2"
+      ],
+      "at": [
+       945.0,
+       670.0
+      ]
+     },
+     {
+      "between": [
+       "Corridor 1",
+       "OUTSIDE"
+      ],
+      "at": [
+       1392.0,
+       540.0
+      ]
+     },
+     {
+      "between": [
+       "Corridor 1",
+       "Bathroom 2"
+      ],
+      "at": [
+       1390.0,
+       605.0
+      ]
+     },
+     {
+      "between": [
+       "Corridor 2",
+       "Bathroom 1"
+      ],
+      "at": [
+       1015.0,
+       760.0
+      ]
+     },
+     {
+      "between": [
+       "Corridor 2",
+       "Room 1"
+      ],
+      "at": [
+       1015.0,
+       1040.0
+      ]
+     },
+     {
+      "between": [
+       "Corridor 2",
+       "Room 2"
+      ],
+      "at": [
+       870.0,
+       915.0
+      ]
+     },
+     {
+      "between": [
+       "Corridor 2",
+       "Room 3"
+      ],
+      "at": [
+       870.0,
+       1040.0
+      ]
+     }
+    ],
+    "windows": [
+     {
+      "room": "Kitchen",
+      "at": [
+       1455.0,
+       342.0
+      ]
+     },
+     {
+      "room": "Bathroom 2",
+      "at": [
+       1455.0,
+       850.0
+      ]
+     },
+     {
+      "room": "Room 1",
+      "at": [
+       1455.0,
+       1120.0
+      ]
+     },
+     {
+      "room": "Room 2",
+      "at": [
+       432.0,
+       835.0
+      ]
+     },
+     {
+      "room": "Room 3",
+      "at": [
+       432.0,
+       1120.0
+      ]
+     }
+    ],
+    "notes": "Entrance door not clearly identifiable; door positions estimated from swing arcs. Bathroom 1 and Bathroom 2 polygons retraced to match printed areas at 100 px per metre. Bathroom 1 and Bathroom 2 share a partition with no door. Window positions approximate."
+   },
+   "usage": {
+    "input": 5926,
+    "output": 2258,
+    "cost_usd": 0.0017216,
+    "seconds": 9.8
+   },
+   "error": null,
+   "issues": [
+    "door Corridor 1<->Bathroom 2 at (1390, 605) px is 0.7 m away from Bathroom 2; a door must sit in the wall of both rooms"
+   ]
+  }
+ ],
+ "rules": {
+  "R1": {
+   "pass": true,
+   "details": []
+  },
+  "R2": {
+   "pass": true,
+   "details": []
+  },
+  "R3": {
+   "pass": true,
+   "details": []
+  },
+  "R4": {
+   "pass": true,
+   "details": []
+  },
+  "R5": {
+   "pass": true,
+   "details": []
+  }
+ }
+}

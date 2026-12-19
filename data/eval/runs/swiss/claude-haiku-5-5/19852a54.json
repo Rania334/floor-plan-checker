@@ -1,0 +1,325 @@
+{
+ "id": "19852a54",
+ "model": "claude-haiku-5-5",
+ "effort": "medium",
+ "status": "verified",
+ "attempts": [
+  {
+   "extraction": {
+    "rooms": [
+     {
+      "name": "Balcony",
+      "type": "outdoor",
+      "polygon": [
+       [
+        210.0,
+        135.0
+       ],
+       [
+        468.0,
+        135.0
+       ],
+       [
+        474.0,
+        240.0
+       ],
+       [
+        210.0,
+        242.0
+       ]
+      ],
+      "printed_area_m2": 2.8
+     },
+     {
+      "name": "Kitchen",
+      "type": "kitchen",
+      "polygon": [
+       [
+        211.0,
+        256.0
+       ],
+       [
+        477.0,
+        256.0
+       ],
+       [
+        477.0,
+        705.0
+       ],
+       [
+        211.0,
+        705.0
+       ]
+      ],
+      "printed_area_m2": 11.9
+     },
+     {
+      "name": "Bedroom 2",
+      "type": "bedroom",
+      "polygon": [
+       [
+        485.0,
+        256.0
+       ],
+       [
+        832.0,
+        256.0
+       ],
+       [
+        832.0,
+        648.0
+       ],
+       [
+        780.0,
+        648.0
+       ],
+       [
+        780.0,
+        705.0
+       ],
+       [
+        485.0,
+        705.0
+       ]
+      ],
+      "printed_area_m2": 15.3
+     },
+     {
+      "name": "Bathroom",
+      "type": "bathroom",
+      "polygon": [
+       [
+        211.0,
+        742.0
+       ],
+       [
+        362.0,
+        742.0
+       ],
+       [
+        362.0,
+        880.0
+       ],
+       [
+        323.0,
+        880.0
+       ],
+       [
+        323.0,
+        975.0
+       ],
+       [
+        211.0,
+        975.0
+       ]
+      ],
+      "printed_area_m2": 3.1
+     },
+     {
+      "name": "Corridor",
+      "type": "hall",
+      "polygon": [
+       [
+        375.0,
+        718.0
+       ],
+       [
+        630.0,
+        718.0
+       ],
+       [
+        630.0,
+        975.0
+       ],
+       [
+        328.0,
+        975.0
+       ],
+       [
+        328.0,
+        882.0
+       ],
+       [
+        375.0,
+        882.0
+       ]
+      ],
+      "printed_area_m2": 7.0
+     },
+     {
+      "name": "Bedroom 1",
+      "type": "bedroom",
+      "polygon": [
+       [
+        211.0,
+        988.0
+       ],
+       [
+        477.0,
+        988.0
+       ],
+       [
+        477.0,
+        1476.0
+       ],
+       [
+        211.0,
+        1476.0
+       ]
+      ],
+      "printed_area_m2": 13.1
+     },
+     {
+      "name": "Room",
+      "type": "room",
+      "polygon": [
+       [
+        485.0,
+        988.0
+       ],
+       [
+        837.0,
+        988.0
+       ],
+       [
+        837.0,
+        1476.0
+       ],
+       [
+        485.0,
+        1476.0
+       ]
+      ],
+      "printed_area_m2": 17.2
+     }
+    ],
+    "doors": [
+     {
+      "between": [
+       "Kitchen",
+       "Balcony"
+      ],
+      "at": [
+       357.0,
+       247.0
+      ]
+     },
+     {
+      "between": [
+       "Kitchen",
+       "Corridor"
+      ],
+      "at": [
+       424.0,
+       711.0
+      ]
+     },
+     {
+      "between": [
+       "Bedroom 2",
+       "Corridor"
+      ],
+      "at": [
+       563.0,
+       711.0
+      ]
+     },
+     {
+      "between": [
+       "Bathroom",
+       "Corridor"
+      ],
+      "at": [
+       366.0,
+       840.0
+      ]
+     },
+     {
+      "between": [
+       "Corridor",
+       "Bedroom 1"
+      ],
+      "at": [
+       427.0,
+       981.0
+      ]
+     },
+     {
+      "between": [
+       "Corridor",
+       "Room"
+      ],
+      "at": [
+       565.0,
+       981.0
+      ]
+     },
+     {
+      "between": [
+       "Corridor",
+       "OUTSIDE"
+      ],
+      "at": [
+       637.0,
+       920.0
+      ]
+     }
+    ],
+    "windows": [
+     {
+      "room": "Bedroom 2",
+      "at": [
+       693.0,
+       247.0
+      ]
+     },
+     {
+      "room": "Bedroom 1",
+      "at": [
+       390.0,
+       1487.0
+      ]
+     },
+     {
+      "room": "Room",
+      "at": [
+       660.0,
+       1486.0
+      ]
+     }
+    ],
+    "notes": "Area of the strip between kitchen and bathroom and the exact corridor outline are approximate; the corridor-east opening is interpreted as the flat entrance door to outside."
+   },
+   "usage": {
+    "input": 3724,
+    "output": 2015,
+    "cost_usd": 0.0013798999999999999,
+    "seconds": 9.1
+   },
+   "error": null,
+   "issues": []
+  }
+ ],
+ "rules": {
+  "R1": {
+   "pass": true,
+   "details": []
+  },
+  "R2": {
+   "pass": true,
+   "details": []
+  },
+  "R3": {
+   "pass": true,
+   "details": []
+  },
+  "R4": {
+   "pass": true,
+   "details": []
+  },
+  "R5": {
+   "pass": true,
+   "details": []
+  }
+ }
+}

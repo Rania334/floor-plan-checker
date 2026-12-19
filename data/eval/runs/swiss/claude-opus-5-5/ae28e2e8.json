@@ -1,0 +1,387 @@
+{
+ "id": "ae28e2e8",
+ "model": "claude-opus-5-5",
+ "effort": "medium",
+ "status": "verified",
+ "attempts": [
+  {
+   "extraction": {
+    "rooms": [
+     {
+      "name": "Kitchen",
+      "type": "kitchen",
+      "polygon": [
+       [
+        198.0,
+        265.0
+       ],
+       [
+        609.0,
+        265.0
+       ],
+       [
+        609.0,
+        557.0
+       ],
+       [
+        198.0,
+        557.0
+       ]
+      ],
+      "printed_area_m2": 11.9
+     },
+     {
+      "name": "Storage 1",
+      "type": "storage",
+      "polygon": [
+       [
+        622.0,
+        265.0
+       ],
+       [
+        699.0,
+        265.0
+       ],
+       [
+        699.0,
+        370.0
+       ],
+       [
+        622.0,
+        370.0
+       ]
+      ],
+      "printed_area_m2": 0.8
+     },
+     {
+      "name": "Bathroom",
+      "type": "bathroom",
+      "polygon": [
+       [
+        967.0,
+        148.0
+       ],
+       [
+        1146.0,
+        148.0
+       ],
+       [
+        1146.0,
+        370.0
+       ],
+       [
+        967.0,
+        370.0
+       ]
+      ],
+      "printed_area_m2": 4.0
+     },
+     {
+      "name": "Storage 2",
+      "type": "storage",
+      "polygon": [
+       [
+        1160.0,
+        265.0
+       ],
+       [
+        1245.0,
+        265.0
+       ],
+       [
+        1245.0,
+        370.0
+       ],
+       [
+        1160.0,
+        370.0
+       ]
+      ],
+      "printed_area_m2": 0.9
+     },
+     {
+      "name": "Corridor",
+      "type": "hall",
+      "polygon": [
+       [
+        622.0,
+        378.0
+       ],
+       [
+        1245.0,
+        378.0
+       ],
+       [
+        1245.0,
+        557.0
+       ],
+       [
+        622.0,
+        557.0
+       ]
+      ],
+      "printed_area_m2": 10.9
+     },
+     {
+      "name": "Bedroom 2",
+      "type": "bedroom",
+      "polygon": [
+       [
+        1260.0,
+        265.0
+       ],
+       [
+        1668.0,
+        265.0
+       ],
+       [
+        1668.0,
+        557.0
+       ],
+       [
+        1260.0,
+        557.0
+       ]
+      ],
+      "printed_area_m2": 11.9
+     },
+     {
+      "name": "Living Room",
+      "type": "living",
+      "polygon": [
+       [
+        198.0,
+        572.0
+       ],
+       [
+        722.0,
+        572.0
+       ],
+       [
+        722.0,
+        900.0
+       ],
+       [
+        198.0,
+        900.0
+       ]
+      ],
+      "printed_area_m2": 17.2
+     },
+     {
+      "name": "Bedroom 1",
+      "type": "bedroom",
+      "polygon": [
+       [
+        1146.0,
+        572.0
+       ],
+       [
+        1668.0,
+        572.0
+       ],
+       [
+        1668.0,
+        870.0
+       ],
+       [
+        1146.0,
+        870.0
+       ]
+      ],
+      "printed_area_m2": 15.5
+     },
+     {
+      "name": "Balcony 1",
+      "type": "outdoor",
+      "polygon": [
+       [
+        120.0,
+        252.0
+       ],
+       [
+        178.0,
+        252.0
+       ],
+       [
+        178.0,
+        910.0
+       ],
+       [
+        120.0,
+        910.0
+       ]
+      ],
+      "printed_area_m2": 3.8
+     },
+     {
+      "name": "Balcony 2",
+      "type": "outdoor",
+      "polygon": [
+       [
+        1690.0,
+        252.0
+       ],
+       [
+        1858.0,
+        252.0
+       ],
+       [
+        1858.0,
+        880.0
+       ],
+       [
+        1690.0,
+        880.0
+       ]
+      ],
+      "printed_area_m2": 10.5
+     }
+    ],
+    "doors": [
+     {
+      "between": [
+       "Kitchen",
+       "Corridor"
+      ],
+      "at": [
+       615.0,
+       438.0
+      ]
+     },
+     {
+      "between": [
+       "Storage 1",
+       "Corridor"
+      ],
+      "at": [
+       660.0,
+       374.0
+      ]
+     },
+     {
+      "between": [
+       "Bathroom",
+       "Corridor"
+      ],
+      "at": [
+       1094.0,
+       375.0
+      ]
+     },
+     {
+      "between": [
+       "Storage 2",
+       "Corridor"
+      ],
+      "at": [
+       1202.0,
+       374.0
+      ]
+     },
+     {
+      "between": [
+       "Bedroom 2",
+       "Corridor"
+      ],
+      "at": [
+       1252.0,
+       448.0
+      ]
+     },
+     {
+      "between": [
+       "Living Room",
+       "Corridor"
+      ],
+      "at": [
+       672.0,
+       565.0
+      ]
+     },
+     {
+      "between": [
+       "Bedroom 1",
+       "Corridor"
+      ],
+      "at": [
+       1196.0,
+       565.0
+      ]
+     },
+     {
+      "between": [
+       "Corridor",
+       "OUTSIDE"
+      ],
+      "at": [
+       1070.0,
+       569.0
+      ]
+     }
+    ],
+    "windows": [
+     {
+      "room": "Kitchen",
+      "at": [
+       188.0,
+       405.0
+      ]
+     },
+     {
+      "room": "Living Room",
+      "at": [
+       188.0,
+       684.0
+      ]
+     },
+     {
+      "room": "Bedroom 2",
+      "at": [
+       1679.0,
+       422.0
+      ]
+     },
+     {
+      "room": "Bedroom 1",
+      "at": [
+       1679.0,
+       660.0
+      ]
+     }
+    ],
+    "notes": "Balconies accessed via windows/doors not clearly marked; no balcony doors listed."
+   },
+   "usage": {
+    "input": 4360,
+    "output": 951,
+    "cost_usd": 0.036460000000000006,
+    "seconds": 8.1
+   },
+   "error": null,
+   "issues": []
+  }
+ ],
+ "rules": {
+  "R1": {
+   "pass": true,
+   "details": []
+  },
+  "R2": {
+   "pass": true,
+   "details": []
+  },
+  "R3": {
+   "pass": true,
+   "details": []
+  },
+  "R4": {
+   "pass": true,
+   "details": []
+  },
+  "R5": {
+   "pass": true,
+   "details": []
+  }
+ }
+}
