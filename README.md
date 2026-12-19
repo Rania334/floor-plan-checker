@@ -66,3 +66,7 @@ CubiCasa5K images are not included because of their licence. To rerun that part,
 12 drawings and 6 scans are too few for firm claims. The clean drawings are also easier than real scanned plans.
 
 Code: MIT. Data in `data/swiss`: CC BY 4.0.
+
+---
+
+More of my work: [rania334.github.io/portfolio](https://rania334.github.io/portfolio/)
